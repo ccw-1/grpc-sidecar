@@ -13,6 +13,8 @@ Application                 grpc-sidecar                    Server
 
 The application only needs to spawn a process, write JSON to stdin, and read JSON from stdout. Logs stay on stderr.
 
+**New to grpc-sidecar?** Read the [user guide](USER_GUIDE.md) for an end-to-end workflow. It covers descriptor sets, third-party `.proto` files, TLS, ProtoJSON request bodies, unary and streaming calls, metadata, errors, and shutdown.
+
 ## Features
 
 * Unary, client-streaming, server-streaming, and bidirectional RPCs.
