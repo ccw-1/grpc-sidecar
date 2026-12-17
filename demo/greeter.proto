@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package demo;
+
+service Greeter {
+  rpc SayHello(HelloRequest) returns (HelloReply);
+  rpc Watch(WatchRequest) returns (stream HelloReply);
+}
+
+message HelloRequest {
+  string name = 1;
+}
+
+message HelloReply {
+  string message = 1;
+}
+
+message WatchRequest {
+  string name = 1;
+  int32 count = 2;
+}
