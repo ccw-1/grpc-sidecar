@@ -185,3 +185,7 @@ The sidecar uses `protodesc` and `dynamicpb` to construct messages at runtime. `
 The sidecar does not need a schema-free wire encoder. It needs descriptors for JSON mapping. Without descriptors, it could forward opaque Protobuf bytes, but it could not reliably map JSON field names and types to the binary wire format.
 
 Treat descriptor files and reflection endpoints as trusted inputs. Metadata can contain credentials. The sidecar does not log message bodies or metadata by default.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
